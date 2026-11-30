@@ -1,3 +1,5 @@
+> **This repository is archived (29 November 2026) and read-only.** Its code now lives inside [hive-mind](https://github.com/danielstewart77/hive-mind), at [`modules/hive-tools`](https://github.com/danielstewart77/hive-mind/tree/master/modules/hive-tools). Make changes there; history, issues and pull requests here stay readable.
+
 # hive-tools
 
 The **body** of a [hive-mind](https://github.com/danielstewart77/hive-mind)
